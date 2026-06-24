@@ -43,9 +43,9 @@
   },
   "homepage": "https://github.com/reatlat/flying-pages#readme",
   "devDependencies": {
-    "@babel/cli": "^7.22.15",
-    "@babel/core": "^7.22.20",
-    "@babel/preset-env": "^7.22.20",
+    "@babel/cli": "^8.0.1",
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
     "babel-preset-minify": "^0.5.2"
   }
 }
